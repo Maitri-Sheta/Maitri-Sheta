@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Maitri Sheta</h1>
+<h1 align="center">Hi , I'm Maitri Sheta</h1>
 <h3 align="center">B.Tech Computer Science Student | AI & Machine Learning Enthusiast | Python Developer</h3>
 
 <p align="center">
@@ -7,20 +7,20 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 Passionate about AI, Machine Learning and Backend Development
-- 🌱 Currently learning **Microsoft Fabric, Hadoop, Advanced Machine Learning & System Design**
-- 🔭 Currently working on **AI-powered Smart Resume Analyzer**
-- 👯 Looking to collaborate on **Open Source, AI/ML and Python Projects**
-- 🤝 Looking for help with **Cloud Computing, DevOps and Large Scale Open Source Projects**
-- 💬 Ask me about **Python, FastAPI, Machine Learning, Git & GitHub**
-- ⚡ Fun Fact: **I enjoy turning ideas into real-world AI projects and participating in hackathons.**
+-  B.Tech Computer Science Engineering Student
+-  Passionate about AI, Machine Learning and Backend Development
+-  Currently learning **Microsoft Fabric, Hadoop, Advanced Machine Learning & System Design**
+-  Currently working on **AI-powered Smart Resume Analyzer**
+-  Looking to collaborate on **Open Source, AI/ML and Python Projects**
+-  Looking for help with **Cloud Computing, DevOps and Large Scale Open Source Projects**
+-  Ask me about **Python, FastAPI, Machine Learning, Git & GitHub**
+-  Fun Fact: **I enjoy turning ideas into real-world AI projects and participating in hackathons.**
 
 ---
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 <p align="left">
 
@@ -30,9 +30,8 @@
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
-- Microsoft Fabric
 - Hadoop Ecosystem
 - Machine Learning
 - Deep Learning
@@ -43,21 +42,21 @@
 
 ---
 
-## 🚀 Featured Skills
+##  Featured Skills
 
-- 🤖 Artificial Intelligence
-- 📊 Machine Learning
-- 🧠 Deep Learning
-- 🐍 Python
-- ⚡ FastAPI
-- 🌐 REST APIs
-- 🗄 PostgreSQL
-- 🔍 Data Structures & Algorithms
-- 🔧 Git & GitHub
+-  Artificial Intelligence
+-  Machine Learning
+-  Deep Learning
+-  Python
+-  FastAPI
+-  REST APIs
+-  PostgreSQL
+-  Data Structures & Algorithms
+-  Git & GitHub
 
 ---
 
-## 📌 Current Focus
+##  Current Focus
 
 - Building AI-powered applications
 - Learning Big Data Technologies
@@ -67,7 +66,7 @@
 
 ---
 
-## 📈 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
 
@@ -79,7 +78,7 @@
 
 ---
 
-## 🔥 GitHub Streak
+##  GitHub Streak
 
 <p align="center">
 
@@ -89,27 +88,25 @@
 
 ---
 
-## 📚 Currently Exploring
+##  Currently Exploring
 
-✔ Microsoft Fabric
+ Hadoop
 
-✔ Hadoop
+ FastAPI
 
-✔ FastAPI
+ Machine Learning
 
-✔ Machine Learning
+ AI Applications
 
-✔ AI Applications
+ Open Source
 
-✔ Open Source
+ Cloud Technologies
 
-✔ Cloud Technologies
-
-✔ System Design
+ System Design
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <p align="left">
 
@@ -129,7 +126,7 @@
 
 ---
 
-## 💡 Quote
+##  Quote
 
 > "Learning never exhausts the mind. Every project is an opportunity to grow."
 
@@ -143,6 +140,8 @@
 
 <p align="center">
 
-⭐️ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-
+ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 </p>
+
+
+
